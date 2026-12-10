@@ -172,6 +172,11 @@ input, textarea {
   max-width: 480px;
 }
 
+button {
+  background-color: #2A1F2D;
+  color: #FFFFFF;
+}
+
 button[type="submit"] {
   display: block;
   background-color: #56E39F;
