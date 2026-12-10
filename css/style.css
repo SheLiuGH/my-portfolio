@@ -175,6 +175,8 @@ input, textarea {
 button {
   background-color: #2A1F2D;
   color: #FFFFFF;
+  border: none;
+  border-radius: 4px;
 }
 
 button[type="submit"] {
